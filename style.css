@@ -566,11 +566,21 @@ h2 {
   font-weight: 700;
 }
 
-.guide-panel dd {
+.guide-troubleshooting {
+  grid-column: 1 / -1;
+  scroll-margin-top: 24px;
+}
+
+.guide-panel dd,
+.guide-troubleshooting p {
   margin-top: 4px;
   color: #4a605d;
   font-size: 14px;
   line-height: 1.65;
+}
+
+.guide-troubleshooting p {
+  margin-bottom: 0;
 }
 
 .footer {
