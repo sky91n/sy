@@ -521,6 +521,58 @@ h2 {
   transform: scaleX(2.1);
 }
 
+.guide {
+  margin-top: clamp(42px, 8vw, 82px);
+  padding-top: 27px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 24px;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.guide-panel {
+  padding: clamp(19px, 3.2vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--panel);
+}
+
+.guide-panel h3 {
+  margin: 0 0 14px;
+  font-size: 19px;
+}
+
+.guide-panel dl,
+.guide-panel dd {
+  margin: 0;
+}
+
+.guide-panel dl > div {
+  padding-block: 11px;
+  border-top: 1px solid var(--line);
+}
+
+.guide-panel dl > div:last-child {
+  padding-bottom: 0;
+}
+
+.guide-panel dt {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.guide-panel dd {
+  margin-top: 4px;
+  color: #4a605d;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
 .footer {
   display: flex;
   align-items: center;
@@ -642,6 +694,11 @@ h2 {
   }
 
   .cloud-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .guide-grid {
     grid-template-columns: 1fr;
     gap: 12px;
   }
