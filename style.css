@@ -521,6 +521,35 @@ h2 {
   transform: scaleX(2.1);
 }
 
+.related-nav {
+  margin-top: 16px;
+}
+
+.related-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px clamp(19px, 3.2vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 19px;
+  background: var(--panel);
+  text-decoration: none;
+}
+
+.related-nav a:hover {
+  border-color: var(--mint);
+}
+
+.related-nav a:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 4px;
+}
+
+.related-nav span {
+  color: var(--mint);
+}
+
 .guide {
   margin-top: clamp(42px, 8vw, 82px);
   padding-top: 27px;
